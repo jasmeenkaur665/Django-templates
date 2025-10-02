@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<h1>Welcome, {{ username }}</h1>
+<p>Current time: {{ time }}</p>
+<ul>
+    {% for fruit in fruits %}
+    <li>{{ fruit }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}

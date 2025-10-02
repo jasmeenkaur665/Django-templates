@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f9;
+    margin: 20px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: green;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
